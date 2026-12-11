@@ -1,0 +1,6 @@
+[theme]
+primaryColor = "#4F8BF9"            # 主色：科技蓝
+backgroundColor = "#f5f7fb"         # 背景色：浅灰蓝
+secondaryBackgroundColor = "#ffffff" # 卡片背景：纯白
+textColor = "#1f3a6e"               # 文字颜色：深藏青
+font = "sans serif"
